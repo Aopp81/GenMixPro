@@ -1,0 +1,14 @@
+PyQt6>=6.7.0
+numpy>=1.26.0
+scipy>=1.12.0
+sounddevice>=0.5.0
+soundfile>=0.12.1
+soxr>=0.4.0
+librosa>=0.10.2
+pyloudnorm>=0.1.1
+pydantic>=2.7.0
+google-genai>=3.8.0
+onnxruntime-directml>=1.20.0
+requests>=2.31.0
+truststore>=0.9.0
+certifi>=2024.0.0

@@ -1,0 +1,43 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller & Inno Setup build outputs (publish installers via GitHub Releases!)
+build/
+dist/
+release/
+*.exe
+*.zip
+*.iss.bak
+
+# GenMix Pro runtime caches, generated audio, recordings & downloaded AI weights
+.analysis_cache/
+.preview_cache/
+.numba_cache/
+Demo_WAVs/
+Generated_WAVs/
+Recordings/
+models/
+midi_mappings/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aiff
+*.part
+*.tmp
+
+# Local dev notes & OS clutter
+PROJECT_MEMORY.md
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
