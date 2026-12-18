@@ -2,6 +2,8 @@
 
 A native Windows desktop DJ mixing studio built for live manual mixing, harmonic & Musical Landscape **AI Auto-Mix**, **USB-MIDI DJ controllers**, localized online music stores, and built-in **YuE2-3B-ONNX** neural track generation (with optional reuse of existing local YuE2 weights or 1-click download).
 
+![GenMix Pro v1.0.0 Studio Interface](docs/screenshot-main.png)
+
 ---
 
 ## Key Features
