@@ -71,7 +71,7 @@ A native Windows desktop DJ mixing studio built for live manual mixing, harmonic
 ## Quick Start
 
 ### Option A — Windows Installer (Recommended)
-Download and run the latest prebuilt Windows installer from the **GitHub Releases** page:
+Download and run the latest prebuilt Windows installer from the [GitHub Releases](https://github.com/Aopp81/GenMixPro/releases) page:
 ```text
 GenMixPro-1.0.0-Setup.exe
 ```
@@ -79,8 +79,8 @@ No Python installation is required. `onnxruntime-directml`, `PyQt6`, `librosa`, 
 
 ### Option B — Run from Source (Windows / Python 3.11–3.14)
 ```powershell
-git clone https://github.com/<your-username>/GenMix-Pro.git
-cd GenMix-Pro
+git clone https://github.com/Aopp81/GenMixPro.git
+cd GenMixPro
 pip install -r requirements.txt
 python run.py
 ```
@@ -108,12 +108,14 @@ Or double-click `launch_genmix.bat`.
 ## Project Structure
 
 ```text
-GenMix-Pro/
+GenMixPro/
 ├── LICENSE                         # GNU General Public License v3.0
 ├── README.md                       # Feature overview, quick start & build guide
 ├── run.py                          # App entry point (source & frozen .exe + Windows truststore)
 ├── launch_genmix.bat               # Windows launcher script
 ├── requirements.txt                # Python dependencies
+├── docs/
+│   └── screenshot-main.png         # Studio UI screenshot
 ├── assets/
 │   ├── genmix_pro.ico              # Multi-size Windows icon
 │   └── genmix_pro.png
