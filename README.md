@@ -71,11 +71,18 @@ A native Windows desktop DJ mixing studio built for live manual mixing, harmonic
 ## Quick Start
 
 ### Option A — Windows Installer (Recommended)
-Download and run the latest prebuilt Windows installer from the [GitHub Releases](https://github.com/Aopp81/GenMixPro/releases) page:
+Download and extract the latest prebuilt Windows installer archive from the [GitHub Releases](https://github.com/Aopp81/GenMixPro/releases) page:
 ```text
-GenMixPro-1.0.0-Setup.exe
+GenMixPro-1.0.0-Setup.zip  (contains GenMixPro-1.0.0-Setup.exe)
 ```
 No Python installation is required. `onnxruntime-directml`, `PyQt6`, `librosa`, `soxr`, `soundfile`, `sounddevice`, and all audio/MIDI dependencies are bundled.
+
+> [!IMPORTANT]
+> **Windows Security / Unblock Disclaimer (Unsigned Open-Source Build):** Because this free open-source build is not signed with a paid Windows Authenticode certificate, Windows marks downloaded archives/installers with Mark-of-the-Web and may show a **Windows Defender SmartScreen** warning.
+> 1. Extract `GenMixPro-1.0.0-Setup.zip`.
+> 2. Right-click `GenMixPro-1.0.0-Setup.exe` → **Properties** → check **Unblock** (bottom-right) → **Apply** → **OK** *(or in PowerShell: `Unblock-File .\GenMixPro-1.0.0-Setup.exe`)*.
+> 3. If SmartScreen still prompts *"Windows protected your PC"*, click **More info** → **Run anyway**.
+> 4. You can optionally verify the file SHA-256 against the checksums published on the [Releases](https://github.com/Aopp81/GenMixPro/releases) page, or build the installer yourself from source via `packaging\build_installer.ps1`.
 
 ### Option B — Run from Source (Windows / Python 3.11–3.14)
 ```powershell
